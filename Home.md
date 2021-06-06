@@ -1,10 +1,10 @@
 # MicroMasters Program in Statistics and Data Science
 ### Core
-* 6.431x Probability - The Science of Uncertainty and Data
-* 6.86x Machine Learning with Python: from Linear Models to Deep Learning
-* 18.6501x Fundamentals of Statistics
-* DS.CFx Capstone Exam in Statistics and Data Science
+* [6.431x Probability](https://github.com/roadfoodr/mitx-sds-resources/wiki/18.6501x) - The Science of Uncertainty and Data
+* [6.86x Machine Learning](https://github.com/roadfoodr/mitx-sds-resources/wiki/6.86x) with Python: from Linear Models to Deep Learning
+* [18.6501x Fundamentals of Statistics](https://github.com/roadfoodr/mitx-sds-resources/wiki/18.6501x)
+* [DS.CFx Capstone Exam](https://github.com/roadfoodr/mitx-sds-resources/wiki/Capstone) in Statistics and Data Science
 ### Electives
-* 6.419x Data Analysis: Statistical Modeling and Computation in Applications
-* 14.310x Data Analysis for Social Scientists
-### Background / Prerequisite knowledge
+* [6.419x Data Analysis](https://github.com/roadfoodr/mitx-sds-resources/wiki/6.419x): Statistical Modeling and Computation in Applications
+* [14.310x Data Analysis](https://github.com/roadfoodr/mitx-sds-resources/wiki/14.310x) for Social Scientists
+### Background / [Prerequisite](https://github.com/roadfoodr/mitx-sds-resources/wiki/Prerequisite) knowledge
