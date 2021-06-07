@@ -1,14 +1,14 @@
 # DS.CFx Capstone Exam in Statistics and Data Science
 
 ### [6.431x Probability](https://github.com/roadfoodr/mitx-sds-resources/wiki/18.6501x) - The Science of Uncertainty and Data
-* [MIT OCW course 6.041/6.431](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/index.htm) with practice exams and solutions
-* [Probability Cheatsheet v2.0](https://static1.squarespace.com/static/54bf3241e4b0f0d81bf7ff36/t/55e9494fe4b011aed10e48e5/1441352015658/probability_cheatsheet.pdf) by William Chen, Joe Blitzstein, et al
+* [MIT OCW course 6.041/6.431](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/index.htm) with practice exams/solutions and lecture notes
 * [6.431x course notes](https://www.davidkhachatrian.com/assets/pdf/notes/Probability%20(6.431x).pdf) by David Khachatrian
+* [Probability Cheatsheet v2.0](http://www.wzchen.com/probability-cheatsheet) by William Chen, Joe Blitzstein, et al
 ### [6.86x Machine Learning](https://github.com/roadfoodr/mitx-sds-resources/wiki/6.86x) with Python: from Linear Models to Deep Learning
-* [MIT OCW course 6.867](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-867-machine-learning-fall-2006/index.htm) with practice exams and solutions
+* [MIT OCW course 6.867](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-867-machine-learning-fall-2006/index.htm) with practice exams/solutions and lecture notes
 * [6.86x course notes](https://www.davidkhachatrian.com/assets/pdf/notes/Machine%20Learning%20with%20Python%20-%20From%20Linear%20Models%20to%20Deep%20Learning%20(6.86x).pdf) by David Khachatrian
 ### [18.6501x Fundamentals of Statistics](https://github.com/roadfoodr/mitx-sds-resources/wiki/18.6501x)
-* [MIT OCW course 18.650](https://ocw.mit.edu/courses/mathematics/18-443-statistics-for-applications-spring-2015/) with practice exams and solutions
+* [MIT OCW course 18.650](https://ocw.mit.edu/courses/mathematics/18-443-statistics-for-applications-spring-2015/) with practice exams/solutions and lecture notes
 * [18.6501x course notes](https://www.davidkhachatrian.com/assets/pdf/notes/Fundamentals%20of%20Statistics%20(18.6501x).pdf) by David Khachatrian
 ### [6.419x Data Analysis](https://github.com/roadfoodr/mitx-sds-resources/wiki/6.419x): Statistical Modeling and Computation in Applications
 ### [14.310x Data Analysis](https://github.com/roadfoodr/mitx-sds-resources/wiki/14.310x) for Social Scientists
