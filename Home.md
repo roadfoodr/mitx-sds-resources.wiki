@@ -1,4 +1,7 @@
 # MicroMasters Program in Statistics and Data Science
+
+This is intended to be a collaborative resource! Learners are encouraged to edit pages to contribute. Let's try to keep it focused with just the "good stuff".
+
 ### Core
 * [6.431x Probability](https://github.com/roadfoodr/mitx-sds-resources/wiki/18.6501x) - The Science of Uncertainty and Data
 * [6.86x Machine Learning](https://github.com/roadfoodr/mitx-sds-resources/wiki/6.86x) with Python: from Linear Models to Deep Learning
