@@ -1,11 +1,11 @@
 # Background / Prerequisite knowledge
-## Python
-## Linear Algebra
-* [Essence of linear algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab) by 3Blue1Brown
-* [A 2020 Vision of Linear Algebra](https://ocw.mit.edu/resources/res-18-010-a-2020-vision-of-linear-algebra-spring-2020/) by Prof. Gilbert Strang
-* [Interactive Linear Algebra](https://textbooks.math.gatech.edu/ila/index.html) by Dan Margalit, Joseph Rabinoff
 ## Calculus
 * [Essence of calculus](https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr) by 3Blue1Brown
 * [Basic Calculus Refresher](http://pages.stat.wisc.edu/~ifischer/calculus.pdf) by Ismor Fischer
 * [Calculus](https://www.mathsisfun.com/calculus/index.html) by Math is Fun advanced
+## Linear Algebra
+* [Essence of linear algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab) by 3Blue1Brown
+* [A 2020 Vision of Linear Algebra](https://ocw.mit.edu/resources/res-18-010-a-2020-vision-of-linear-algebra-spring-2020/) by Prof. Gilbert Strang
+* [Interactive Linear Algebra](https://textbooks.math.gatech.edu/ila/index.html) by Dan Margalit, Joseph Rabinoff
+## Python
 ## R
