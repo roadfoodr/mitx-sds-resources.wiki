@@ -10,3 +10,9 @@
 * [Linear algebra explained in four pages](https://minireference.com/static/tutorials/linear_algebra_in_4_pages.pdf) by Ivan Savov
 ## Python
 ## R
+## Other tools
+* [Wolfram Alpha](https://www.wolframalpha.com/)
+* [Wolfram Cloud](https://www.wolframcloud.com/)
+  * "Hint: don't forget the `Simplify[]` around your `Solve[]` for something a little easier to transcribe."
+* [Desmos Graphing Calculator](https://www.desmos.com/calculator) 
+* [Desmos Matrix Calculator](https://www.desmos.com/matrix) 
