@@ -7,5 +7,6 @@
 * [Essence of linear algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab) by 3Blue1Brown
 * [A 2020 Vision of Linear Algebra](https://ocw.mit.edu/resources/res-18-010-a-2020-vision-of-linear-algebra-spring-2020/) by Prof. Gilbert Strang
 * [Interactive Linear Algebra](https://textbooks.math.gatech.edu/ila/index.html) by Dan Margalit, Joseph Rabinoff
+* [Linear algebra explained in four pages](https://minireference.com/static/tutorials/linear_algebra_in_4_pages.pdf) Excerpt from the "No Bullshit Guide to Linear Algebra" by Ivan Savov
 ## Python
 ## R
