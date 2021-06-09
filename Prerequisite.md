@@ -16,4 +16,5 @@
 * [Wolfram Cloud](https://www.wolframcloud.com/)
   * "Hint: don't forget the `Simplify[]` around your `Solve[]` for something a little easier to transcribe."
 * [Desmos Graphing Calculator](https://www.desmos.com/calculator) 
-* [Desmos Matrix Calculator](https://www.desmos.com/matrix) 
+* [Desmos Matrix Calculator](https://www.desmos.com/matrix)
+* [Symbolab Math Solver](https://www.symbolab.com/solver/) Step by Step calculator
