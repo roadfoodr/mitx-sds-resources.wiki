@@ -24,3 +24,6 @@
 * [Desmos Graphing Calculator](https://www.desmos.com/calculator) 
 * [Desmos Matrix Calculator](https://www.desmos.com/matrix)
 * [Symbolab Math Solver](https://www.symbolab.com/solver/) Step by Step calculator
+## Visualization
+* [The Visual Display of Quantitative Information, Edward Tufte](https://www.edwardtufte.com/tufte/books_vdqi)
+  * also Envisioning Information and Visual Explanations, but I'd suggest starting with The Visual Display of Quantitative Information
