@@ -25,5 +25,5 @@
 * [Desmos Matrix Calculator](https://www.desmos.com/matrix)
 * [Symbolab Math Solver](https://www.symbolab.com/solver/) Step by Step calculator
 ## Visualization
-* [The Visual Display of Quantitative Information, Edward Tufte](https://www.edwardtufte.com/tufte/books_vdqi)
+* [The Visual Display of Quantitative Information](https://www.edwardtufte.com/tufte/books_vdqi) by Edward Tufte
   * also, _Envisioning Information_ and _Visual Explanations_ by the same author, but start with _The Visual Display of Quantitative Information_.
