@@ -26,4 +26,4 @@
 * [Symbolab Math Solver](https://www.symbolab.com/solver/) Step by Step calculator
 ## Visualization
 * [The Visual Display of Quantitative Information, Edward Tufte](https://www.edwardtufte.com/tufte/books_vdqi)
-  * also Envisioning Information and Visual Explanations, but I'd suggest starting with The Visual Display of Quantitative Information
+  * also, _Envisioning Information_ and _Visual Explanations_ by the same author, but start with _The Visual Display of Quantitative Information_.
