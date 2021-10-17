@@ -17,6 +17,7 @@
 * [Linear Algebra - Foundations to Frontiers](https://www.edx.org/course/linear-algebra-foundations-to-frontiers) by UTAustinX
 ## Python
 ## R
+* [R for Statistics 571](http://pages.stat.wisc.edu/~st571-1/r-stat571.pdf) by Bret Larget
 ## Other tools
 * [Wolfram Alpha](https://www.wolframalpha.com/)
 * [Wolfram Cloud](https://www.wolframcloud.com/)
