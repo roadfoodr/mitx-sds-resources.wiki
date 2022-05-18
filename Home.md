@@ -11,3 +11,5 @@ This is intended to be a collaborative resource! Learners are encouraged to edit
 * [6.419x Data Analysis](https://github.com/roadfoodr/mitx-sds-resources/wiki/6.419x): Statistical Modeling and Computation in Applications
 * [14.310x Data Analysis](https://github.com/roadfoodr/mitx-sds-resources/wiki/14.310x) for Social Scientists
 ### Background / [Prerequisite](https://github.com/roadfoodr/mitx-sds-resources/wiki/Prerequisite) knowledge
+### Other
+* [Compilation of unofficial study groups](https://github.com/Andrej1A/Statistics-and-Data-Science-MicroMasters) related to SDS courses
